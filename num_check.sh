@@ -2,6 +2,7 @@
 
 # Function to check if the input is greater or not
 
+<< comment
 read -p "Enter a number: " num
 
 if [[ num -ge 10]];
@@ -12,3 +13,5 @@ else
 
 #To close if condition statement
 fi
+
+comment
